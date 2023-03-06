@@ -85,7 +85,7 @@
 
 ### Art
 
-![itch.io logo](https://static.itch.io/images/itchio-black.png)
+[![itch.io logo](https://static.itch.io/images/itchio-black.png)](https://itch.io/)
 
  - [itch.io](https://itch.io/)
 ---
