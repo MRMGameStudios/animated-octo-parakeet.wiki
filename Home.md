@@ -1,6 +1,6 @@
 # Welcome to the animated-octo-parakeet wiki! :octocat:
 
-*Use this as a way to explore the research that went into the project and follow specific content related to a sub-project.*
+<em>Use this as a way to explore the research that went into the project and follow specific content related to a sub-project.</em>
 ---
 ---
 
