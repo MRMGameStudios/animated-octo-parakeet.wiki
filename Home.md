@@ -2,6 +2,7 @@
 
 *Use this as a way to explore the research that went into the project and follow specific content related to a sub-project.*
 ---
+---
 
 
 | Table of Contents||
@@ -12,6 +13,7 @@
 | [Resources](#Resources) | List of resources we use to get up to speed and help onboard new team members|
 
 
+---
 ---
 
 [<H3>Project Ideas</H3>](#ProjectIdeas)
@@ -34,6 +36,7 @@
 
 [<H3>Resources</H3>](#Resources)
 
+---
 ---
 
 
