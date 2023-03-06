@@ -5,12 +5,7 @@
 ---
 
 
-| Table of Contents||
-| ----------- | ----------- |
-| [Project Ideas](#ProjectIdeas) | Here is where we keep the upcoming Projects|
-| [How-To's](#HowTos)| Internal Docs for How to do stuff|
-| [Assets](#Assets) | We keep our go-to assets here|
-| [Resources](#Resources) | List of resources we use to get up to speed and help onboard new team members|
+
 
 
 ---
