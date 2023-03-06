@@ -66,7 +66,28 @@
  - [AdamCyounis](https://www.youtube.com/@AdamCYounis/videos)
  - [Peter 'Pixel Pete' Milko](https://www.youtube.com/@PeterMilko)
 
+---
 
+### Game Engines
+
+![Unity Game Engine logo](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Unity_Technologies_logo.svg/275px-Unity_Technologies_logo.svg.png?20210922191320)
+
+ - [Unity](https://unity.com/)
+
+![Defold Game Engine logo](https://defold.com/images/logo/defold/logo_with_text/logo-ver-classic-white-160.png)
+
+ - [Defold](https://defold.com/)
+
+![Godot Game Engine logo](https://avatars.githubusercontent.com/u/6318500?s=200&v=4)
+
+ - [Godot](https://godotengine.org/)
+     - [Github](https://github.com/godotengine)
+
+### Art
+
+![itch.io logo](https://static.itch.io/images/itchio-black.png)
+
+ - [itch.io](https://itch.io/)
 ---
 
 
