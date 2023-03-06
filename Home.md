@@ -101,7 +101,11 @@
 
  - aseprite
 
-[![aseprite logo](https://www.aseprite.org/assets/images/header-logo.png)](https://www.aseprite.org/) 
+[![aseprite logo](https://www.aseprite.org/assets/images/header-logo.png)](https://www.aseprite.org/)
+
+ - Craftpix
+
+[![Craftpix logo](https://craftpix.net/wp-content/themes/craftpix/assets/images/logo.svg)](https://craftpix.net/categorys/sprites/)
 
 ---
 
