@@ -95,6 +95,13 @@
 
 [![itch.io logo](https://static.itch.io/images/itchio-black.png)](https://itch.io/)
 
+ - Figma
+
+[![Figma logo](https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Figma-logo.svg/80px-Figma-logo.svg.png?20190122211436)](https://www.figma.com/)
+
+ - aseprite
+
+[![aseprite logo](https://www.aseprite.org/assets/images/header-logo.png)](https://www.aseprite.org/) 
 
 ---
 
