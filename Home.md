@@ -35,7 +35,7 @@
 ---
 
 
-<link/>![3.5 inch floppy labled Game From Scratch](https://gamefromscratch.com/wp-content/uploads/2020/07/cropped-FloppyLogoBlue-1-e1596321567124-90x89.png)
+![3.5 inch floppy labled Game From Scratch](https://gamefromscratch.com/wp-content/uploads/2020/07/cropped-FloppyLogoBlue-1-e1596321567124-90x89.png)
 
 
 [GamesFromScratch.com Resources Blog](https://gamefromscratch.com/resources/)
@@ -49,11 +49,9 @@
 
 
 ---
+### YouTube
+![YouTube logo](https://www.clipartmax.com/png/small/114-1147572_emergency-response-trailer-deployment-and-feature-demonstration-small-picture-of-youtube.png)
 
- | Syntax | Description |
-| ----------- | ----------- |
-| Header | Title |
-| Paragraph | Text 
-
+---
 
 
