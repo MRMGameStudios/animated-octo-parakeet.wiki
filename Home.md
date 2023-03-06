@@ -1,4 +1,4 @@
-# Welcome to the animated-octo-parakeet wiki!
+# Welcome to the animated-octo-parakeet wiki! :octocat:
 
 *Use this as a way to explore the research that went into the project and follow specific content related to a sub-project.*
 ---
@@ -51,6 +51,21 @@
 ---
 ### YouTube
 ![YouTube logo](https://www.clipartmax.com/png/small/114-1147572_emergency-response-trailer-deployment-and-feature-demonstration-small-picture-of-youtube.png)
+
+### Coding
+
+ - [Javidx9 - Embedding Lua in C++ #1](https://www.youtube.com/watch?v=4l5HdmPoynw)
+     - [GitHub](https://github.com/OneLoneCoder) 
+ - [GameFromScratch - Playlists](https://www.youtube.com/@gamefromscratch/playlists)
+ - [GameFromScratch - Defold Game Engine Tutorial Series](https://www.youtube.com/watch?v=4XGbQ92FzRI&list=PLS9MbmO_ssyC5gN_850U7iz21ZhdjS3J8)    
+     - [Blog](https://gamefromscratch.com/)
+ - [tutorialsEU - C#](https://www.youtube.com/@tutorialsEUC/playlists)
+     - [Blog](https://tutorials.eu/)
+### Pixel Art
+
+ - [AdamCyounis](https://www.youtube.com/@AdamCYounis/videos)
+ - [Peter 'Pixel Pete' Milko](https://www.youtube.com/@PeterMilko)
+
 
 ---
 
