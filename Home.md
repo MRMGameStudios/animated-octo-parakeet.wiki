@@ -1,17 +1,19 @@
 # Welcome to the animated-octo-parakeet wiki! :octocat:
+<em>The SMART in SMART goals stands for Specific, Measurable, Achievable, Relevant, and Time-Bound</em>
+
+---
 
 <em>Use this as a way to explore the research that went into the project and follow specific content related to a sub-project.</em>
----
----
-
-
-
-
 
 ---
+
+
 ---
 
 [<H3>Project Ideas</H3>](#ProjectIdeas)
+<p>example-proj1</p>
+<p>example-proj2</p>
+<p>example-proj3</p>
 
 ---
 
