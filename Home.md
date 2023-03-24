@@ -116,3 +116,5 @@
 ---
 
 [meta human state of unreal 23’]( https://youtu.be/pnaKyc3mQVk)
+
+[SOLID code principals](https://youtu.be/q1qKv5TBaOA)
