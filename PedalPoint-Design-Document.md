@@ -1,17 +1,29 @@
-Pedal Point – Rhythm game that has a player character who moves on a music staff (platform), with the rhythm of the music that is playing for the given level. The crux of the gameplay loop depends on the player understanding the circle of fifths. In the first level, the player is introduced to the mechanics, and constraints. Broad stroke
+# Pedal Point
 
-Elevator Pitch (credit to ChatGPT): 
+---
+---
+Rhythm game that has a player character who moves on a music staff (platform), with the rhythm of the music that is playing for the given level. The crux of the gameplay loop depends on the player understanding the circle of fifths. In the first level, the player is introduced to the mechanics, and constraints. Broad stroke
+
+[<H4>Elevator Pitch </H4>](#ElevatorPitch)
+
 
 "Imagine a musical adventure where you explore the captivating world of the Circle of Fifths! Embark on a journey through a vibrant and enchanting land, brimming with musical wonders. As you progress, you'll unravel the secrets of harmony and chord progression, all while mastering the art of platforming. Traverse stunning side-scrolling landscapes, each representing a different musical key, and collect magical music notes to unlock chords. Your goal? To complete the legendary Circle of Fifths, a sacred musical pattern that holds immense power and beauty. Will you rise to the challenge, conquer the platforms, and harmonize the world with your musical prowess? The Circle of Fifths awaits, calling upon you to become the maestro of melody!"
-<br/>
 
-Scope: 
+---
+
+[<H3>Scope</H3>](#Scope)
+---
+---
 
 The Circle of Fifths helps novice musicians understand key relationships and chord progressions in a visual and organized way.
 
-Controls: 
+---
+
+[<H3>Controls</H3>](#Controls)
 
 The player will move left and right as the screen scrolls from right to left and the player Then encounter enemies which they will need to defeat with the notes in the particular Key, and penalized if they use notes outside of the given key.
+
+---
 
 Gameplay:
 
