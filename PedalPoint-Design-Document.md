@@ -1,4 +1,4 @@
-# Pedal Point
+<H1>Pedal Point</H1>
 
 ---
 ---
@@ -25,10 +25,10 @@ The player will move left and right as the screen scrolls from right to left and
 
 ---
 
-Gameplay:
+[<H3>Gameplay</H3>](#Gameplay)
 
-Mode:
-  - Speed:
+[<li/>Mode](#Mode)
+  + Speed:
 
     4/4 time is the base mode
     Time signature will be a measure of the level of difficulty Complexity:
@@ -36,11 +36,12 @@ Mode:
     Put together a chord, running collect (coins) notes, to build a chord. (all the notes in the triad for example)
     Use chords to defeat enemies, given the level of the key G sharp, the player will use notes that are in the key to defeat enemies in the level.
     The player will need to keep chord progressions closer to each other (Harmony) to get combo bonus and more xp. 
-  - Rewards:
-    
-    Combo bonus
+
+
+[<li/>Rewards](#Rewards)
+
++ Combo bonus
 
 Suggestions:
 
-    Players could stay within a key in a way to keep them in an area of understanding within the circle of fifths. A potential design decision could be to offer a mode that keeps a player in a key until they reach a level of proficiency with the key.
-
+<oli>Players could stay within a key in a way to keep them in an area of understanding within the circle of fifths. A potential design decision could be to offer a mode that keeps a player in a key until they reach a level of proficiency with the key.</ol>
