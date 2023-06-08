@@ -40,6 +40,8 @@ The player will move left and right as the screen scrolls from right to left and
 
 [<li/>Rewards](#Rewards)
 
+ ** Players will be presented with [Power-Ups] that will grant them different accidentals within the level they are playing. These power-ups can range from (left) double-flat, (middle) natural, (right) double-sharp. 
+
 + Combo bonus
 
 Suggestions:
@@ -47,8 +49,7 @@ Suggestions:
 <oli>Players could stay within a key in a way to keep them in an area of understanding within the circle of fifths. A potential design decision could be to offer a mode that keeps a player in a key until they reach a level of proficiency with the key.</ol>
 
 
-[Repl](#REPL)
-<iframe src="https://replit.com/@urmarc443/animated-octo-parakeet" width="600" height="400" />
+
 
 [GPT](#GPT)
 - In the context of the circle of fifths and tonality, D♭ major and F♯ major have different relationships and positions.
