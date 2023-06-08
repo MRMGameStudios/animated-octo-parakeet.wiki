@@ -21,7 +21,7 @@ The Circle of Fifths helps novice musicians understand key relationships and cho
 
 [<H3>Controls</H3>](#Controls)
 
-The player will move left and right as the screen scrolls from right to left and the player Then encounter enemies which they will need to defeat with the notes in the particular Key, and penalized if they use notes outside of the given key.
+The player will move left and right as the screen scrolls from right to left and the player Then encounter enemies which they will need to defeat with the notes in the particular Key, and be penalized if they use notes outside of the given key.
 
 ---
 
@@ -31,16 +31,29 @@ The player will move left and right as the screen scrolls from right to left and
   + Speed:
 
     4/4 time is the base mode
-    Time signature will be a measure of the level of difficulty Complexity:
-    Key signature will keep the player confined to a certain key in order for the player to select notes Objective type:
+    Time signature will be a measure of the level of difficulty or Complexity:
+    A key signature will keep the player confined certain key in order for the player to select notes Objective type:
     Put together a chord, running collect (coins) notes, to build a chord. (all the notes in the triad for example)
-    Use chords to defeat enemies, given the level of the key G sharp, the player will use notes that are in the key to defeat enemies in the level.
-    The player will need to keep chord progressions closer to each other (Harmony) to get combo bonus and more xp. 
+    Use chords to defeat enemies, given the level of the key G sharp, the player will use notes that are in the key to defeat enemies in   the level.
+    The player will need to keep chord progressions closer to each other (Harmony) to get a combo bonus and more xp. 
 
+<br/>
+
+
+- Using the screenshots from some research to explain the idea of gameplay flow. 
+
+- Start by expanding to the player the dynamics of a note, and how it fits into the composition that sounds in the triad [listed in image].
+<image of Staff and notes that make up Grand Staff AND image Staff in C-Major showing the various notes relative to the treble clef AND Mirror treble&bass clef>
+
+- Middle-C models  
+<image of C in variations>
+
+- Staff Reference with various key signatures
+<image of music staff[s] showing the different key signatures represented with music accidentals in the numerous music staffs in a grid pattern>
 
 [<li/>Rewards](#Rewards)
 
- ** Players will be presented with [Power-Ups] that will grant them different accidentals within the level they are playing. These power-ups can range from (left) double-flat, (middle) natural, (right) double-sharp. 
+ ** Players will be presented with [Power-Ups] that will grant them different accidentals within the level they are playing. These power-ups can range from (left) double-flat, (middle) natural, and (right) double-sharp. 
 
 + Combo bonus
 
