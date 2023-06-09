@@ -11,24 +11,29 @@
 ---
 
 [<H3>Project Ideas</H3>](#ProjectIdeas)
-<div>
-<p>Pedal Point
+
+
+Pedal Point
  
 ---
 
-The term defined by wikipedia.org/wiki/pedal_point/:The term comes from the organ for its ability to sustain a note indefinitely and the tendency for such notes to be played on an organ's pedal keyboard.</p>
-</div>
-<div>
-<p>Game Loop:
+Defined by wikipedia.org/wiki/pedal_point/: The term comes from the organ for its ability to sustain a note indefinitely and the tendency for such notes to be played on an organ's pedal keyboard.</p>
+
+Game Loop:
 
 ---
 
-running with the rhythm of a song played as a music note hopping onto lines of the staff which are the tones to play ontop of a background track. 
+Running along a music staff with the rhythm of a song played in the background, the player character is a music note hopping onto lines of the staff which are the tones to play in the background track. The player will earn rewards (*Power-Ups*) by successfully hoping on what would be a chord in a music stanza. The player starts in the Key of C Major and will start songs/levels positioned on middle C of the grand staff. A player will be penalized if they don't hop on the correct count in time/tempo or jump on the wrong platform (line on the staff) in a given key. The object of the level is to complete the music piece/song/riff and get as many points as possible. The points meter will act as a guide at the top of the UI, providing the player with a visual pulse of the tempo, while also filling up from left to right and displaying the numeric value of the player's points.  
 
--> inspired by Geometry Dash
-![Steam game Geometry Dash]("https://store.steampowered.com/app/322170/Geometry_Dash/)
-</p>
-</div>
+---
+
+Inspired by Geometry Dash
+
+
+![Steam game Geometry Dash](https://cdn.akamai.steamstatic.com/steam/apps/322170/ss_f8428bf7ccc0e1412a8d9eee24d5c483df38ab54.1920x1080.jpg?t=1624472273)
+
+[Link to the steam page for Geometry Dash](https://store.steampowered.com/app/322170/Geometry_Dash/)
+
 <p>example-proj3</p>
 
 ---
