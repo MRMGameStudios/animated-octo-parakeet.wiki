@@ -78,3 +78,20 @@ F♯ major, on the other hand, is found at the 7th position on the circle of fif
 In terms of tonality, D♭ major and F♯ major have different characteristics. D♭ major is often associated with a rich and warm sound due to its five flats, which include the black keys on the piano. It is commonly used in romantic and impressionistic music. On the other hand, F♯ major has a brighter and more sharp quality because of its six sharps. It is less common in classical music but is utilized in certain genres like jazz and some contemporary music.
 
 Overall, the circle of fifths provides a useful visual representation of key relationships and can aid in understanding tonalities and key signatures.
+
+
+[reference images](#Images)
+
+Middle C
+
+
+![middle c modeled as a mirrored scale in treble clef and bass clef](https://static.wixstatic.com/media/07cc9a_cf2e8707f7c445ee8e1342273f9dafd2.png/v1/fill/w_368,h_266,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/07cc9a_cf2e8707f7c445ee8e1342273f9dafd2.png)
+
+
+Hard to read Notes on Sheet music
+
+<note We should try to aim to include these notes as a level of complexity on the varying levels of difficulty>
+
+![picture of sheet music with notes vertically stacked and their respective labels to the right also stacked](https://i.redd.it/z2n0e28q6n941.jpg)
+
+
