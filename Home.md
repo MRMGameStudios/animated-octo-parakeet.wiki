@@ -141,3 +141,31 @@ Inspired by Geometry Dash
 [meta human state of unreal 23’]( https://youtu.be/pnaKyc3mQVk)
 
 [SOLID code principals](https://youtu.be/q1qKv5TBaOA)
+
+
+
+---
+
+[Inspiration](#Inspiration)
+
+Inspriation
+
+---
+---
+
+Crypt of the Necrodancer
+![cartoon picture of a scene from the game Crypt of the Necrodancer](https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/02/collage-maker-09-feb-2023-01-48-pm.jpg?q=50&fit=crop&w=1500&dpr=1.5)
+
+Lanota
+
+![painted image of the game Lanota](https://static0.gamerantimages.com/wordpress/wp-content/uploads/2023/02/collage-maker-09-feb-2023-01-43-pm.jpg?q=50&fit=crop&w=1500&dpr=1.5)
+
+[Video gameplay of the game Lanota including scenes of tutorial](https://youtu.be/WrSRbn59utw)
+
+---
+
+Side scroll mechanic from Chikutaku
+[Chikutaku](https://watsonamelia.itch.io/chikutaku)
+![Picture of the characters from the game Chikutaku an anime rhythm game](https://img.itch.zone/aW1nLzExMDQ1MjI1LnBuZw==/315x250%23c/BC9%2BFh.png)
+
+
