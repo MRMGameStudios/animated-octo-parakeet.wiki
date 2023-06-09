@@ -11,8 +11,24 @@
 ---
 
 [<H3>Project Ideas</H3>](#ProjectIdeas)
-<p>example-proj1</p>
-<p>example-proj2</p>
+<div>
+<p>Pedal Point
+ 
+---
+
+The term defined by wikipedia.org/wiki/pedal_point/:The term comes from the organ for its ability to sustain a note indefinitely and the tendency for such notes to be played on an organ's pedal keyboard.</p>
+</div>
+<div>
+<p>Game Loop:
+
+---
+
+running with the rhythm of a song played as a music note hopping onto lines of the staff which are the tones to play ontop of a background track. 
+
+-> inspired by Geometry Dash
+![Steam game Geometry Dash]("https://store.steampowered.com/app/322170/Geometry_Dash/)
+</p>
+</div>
 <p>example-proj3</p>
 
 ---
