@@ -164,8 +164,8 @@ Lanota
 
 ---
 
-Side scroll mechanic from Chikutaku
-[Chikutaku](https://watsonamelia.itch.io/chikutaku)
+Side scroll mechanic from [Chikutaku](https://watsonamelia.itch.io/chikutaku)
+
 ![Picture of the characters from the game Chikutaku an anime rhythm game](https://img.itch.zone/aW1nLzExMDQ1MjI1LnBuZw==/315x250%23c/BC9%2BFh.png)
 
 
